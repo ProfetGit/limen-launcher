@@ -1,0 +1,104 @@
+{
+ "objects": {
+  "icons/icon_128x128.png": {
+   "hash": "b62ca8ec10d07e6bf5ac8dae0c8c1d2e6a1e3356",
+   "size": 9101
+  },
+  "icons/icon_16x16.png": {
+   "hash": "5ff04807c356f1beed0b86ccf659b44b9983e3fa",
+   "size": 781
+  },
+  "icons/icon_256x256.png": {
+   "hash": "8030dd9dc315c0381d52c4782ea36c6baf6e8135",
+   "size": 19642
+  },
+  "icons/icon_32x32.png": {
+   "hash": "af96f55a90eaf11b327f1b5f8834a051027dc506",
+   "size": 2063
+  },
+  "icons/icon_48x48.png": {
+   "hash": "b80b6e9ff01c78c624df5429e1d3dcd3d5130834",
+   "size": 3409
+  },
+  "icons/minecraft.icns": {
+   "hash": "f00657542252858a721e715a2e888a9226404e35",
+   "size": 374665
+  },
+  "icons/snapshot/icon_128x128.png": {
+   "hash": "958d57021d8009de55d6e9e19957a72545e3c30c",
+   "size": 9083
+  },
+  "icons/snapshot/icon_16x16.png": {
+   "hash": "949afe72d4d3d785dab52d8baaefeb0e38b3c067",
+   "size": 783
+  },
+  "icons/snapshot/icon_256x256.png": {
+   "hash": "9f84f917a09facacf1235eed3fa77789e4554afb",
+   "size": 19683
+  },
+  "icons/snapshot/icon_32x32.png": {
+   "hash": "26ad18d9f4ef0a71255459b5f01b738b81dbc7dc",
+   "size": 1970
+  },
+  "icons/snapshot/icon_48x48.png": {
+   "hash": "df274fe57c49ef1af6d218703d805db76a5c8af9",
+   "size": 3225
+  },
+  "icons/snapshot/minecraft.icns": {
+   "hash": "65ebca3306ccd6d7f9d5de8f1cc7a1216d80246d",
+   "size": 318515
+  },
+  "minecraft/font/include/unifont.json": {
+   "hash": "402ded0eebd448033ef415e861a17513075f80e7",
+   "size": 3993
+  },
+  "minecraft/font/include/unifont_pua.json": {
+   "hash": "db5582c177aca966ba1a9b062cead233a262a939",
+   "size": 136
+  },
+  "minecraft/font/unifont.zip": {
+   "hash": "ccd5ac4767ce0a9c71d1dd62f2dc25449789b5dd",
+   "size": 1559654
+  },
+  "minecraft/font/unifont_jp.zip": {
+   "hash": "590470ab0f17afb73a4e41d9cb56fdbe069d275a",
+   "size": 234900
+  },
+  "minecraft/font/unifont_pua.zip": {
+   "hash": "d7caa0e3aa5eb656c51817ae4bfbf3c4d72cdaad",
+   "size": 100360
+  },
+  "minecraft/lang/af_za.json": {
+   "hash": "7a3978d0863b21fb70cb85766b2d86b2f2ce8b5c",
+   "size": 595680
+  },
+  "minecraft/lang/ar_sa.json": {
+   "hash": "d0071472e58f4a8048ec8fe92929b67da9a1f387",
+   "size": 710155
+  },
+  "minecraft/lang/ast_es.json": {
+   "hash": "3e86626207f55d95866a5b27f113112a633e32cf",
+   "size": 614738
+  },
+  "minecraft/lang/az_az.json": {
+   "hash": "d019d6f729cc0f7c2faf39077ead9bf7fc1d813f",
+   "size": 620694
+  },
+  "minecraft/lang/ba_ru.json": {
+   "hash": "f63aae4fa8c58b882855a3165a93749598f603f7",
+   "size": 759134
+  },
+  "minecraft/lang/bar.json": {
+   "hash": "eaad75f09a53560007ad169921b72426b4d577d1",
+   "size": 610289
+  },
+  "minecraft/lang/be_by.json": {
+   "hash": "69444deb24707afd52144754d0b079ef53ea1459",
+   "size": 792269
+  },
+  "minecraft/lang/be_latn.json": {
+   "hash": "bb9b7be5cc2fe3bd2eece954355006e11cfc8f0b",
+   "size": 634838
+  }
+ }
+}

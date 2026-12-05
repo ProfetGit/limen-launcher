@@ -1,0 +1,37 @@
+  <log4j:Event logger="FabricLoader/GameProvider" timestamp="1796474589051" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Loading Minecraft 26.3 with Fabric Loader 0.20.1]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Mappings" timestamp="1796474589056" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Mappings not present!]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Metadata" timestamp="1796474589123" level="WARN" thread="ForkJoinPool-1-worker-8">
+    <log4j:Message><![CDATA[Mod punchy uses the version 3.2b which isn't compatible with Loader's extended semantic version format (Could not parse version number component '2b'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Resolution" timestamp="1796474589467" level="WARN" thread="main">
+    <log4j:Message><![CDATA[Mod resolution failed]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Resolution" timestamp="1796474589467" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Immediate reason: [HARD_DEP_NO_CANDIDATE betterblockentities 1.4.1+mc26.3 {depends sodium @ [>=0.9.3-beta.3]}, ROOT_FORCELOAD_SINGLE betterblockentities 1.4.1+mc26.3]]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Resolution" timestamp="1796474589468" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Reason: [HARD_DEP betterblockentities 1.4.1+mc26.3 {depends sodium @ [>=0.9.3-beta.3]}, NEG_HARD_DEP distanthorizons 3.4.0 {breaks iris @ [<1.11.99]}]]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader/Resolution" timestamp="1796474589470" level="INFO" thread="main">
+    <log4j:Message><![CDATA[Fix: add [], remove [iris 1.11.7+mc26.3], replace [[sodium 0.9.2+mc26.3] -> add:sodium 0.9.3-beta.3 ([[0.9.3-beta.3,∞)])]]]></log4j:Message>
+  </log4j:Event>
+  <log4j:Event logger="FabricLoader" timestamp="1796474589486" level="ERROR" thread="main">
+    <log4j:Message><![CDATA[Incompatible mods found!]]></log4j:Message>
+    <log4j:Throwable><![CDATA[net.fabricmc.loader.impl.FormattedException: Some of your mods are incompatible with the game or each other!
+A potential solution has been determined, this may resolve your problem:
+	 - Remove mod 'Iris' (iris) 1.11.7+mc26.3 (/home/emppu/Documents/curseforge/minecraft/Instances/Profet's Modpack/mods/iris-fabric-1.11.7+mc26.3.jar).
+	 - Replace mod 'Sodium' (sodium) 0.9.2+mc26.3 with version 0.9.3-beta.3 or later.
+More details:
+	 - Mod 'BBE' (betterblockentities) 1.4.1+mc26.3 requires version 0.9.3-beta.3 or later of mod 'Sodium' (sodium), but only the wrong version is present: 0.9.2+mc26.3!
+	 - Mod 'Distant Horizons' (distanthorizons) 3.4.0 is incompatible with any version before 1.11.99 of mod 'Iris' (iris), yet a conflicting version is present: 1.11.7+mc26.3!
+	at net.fabricmc.loader.impl.FormattedException.ofLocalized(FormattedException.java:51)
+	at net.fabricmc.loader.impl.FabricLoaderImpl.load(FabricLoaderImpl.java:207)
+	at net.fabricmc.loader.impl.launch.knot.Knot.init(Knot.java:142)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:66)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+]]></log4j:Throwable>
+  </log4j:Event>

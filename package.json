@@ -1,0 +1,14 @@
+{
+  "name": "limen-ui",
+  "private": true,
+  "scripts": {
+    "css": "tailwindcss -i ui/input.css -o ui/dist/app.css --minify",
+    "css:watch": "tailwindcss -i ui/input.css -o ui/dist/app.css --watch"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource/pixelify-sans": "^5.3.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

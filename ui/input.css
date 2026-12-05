@@ -1,0 +1,194 @@
+@import "tailwindcss";
+@source "../app/src";
+@source "./dist/index.html";
+@source "./dist/app.js";
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url("fonts/inter.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Pixelify Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url("fonts/pixelify-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Pixelify Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url("fonts/pixelify-700.woff2") format("woff2");
+}
+
+@theme {
+  --color-ground: #141412;
+  --color-panel: #1e1e1b;
+  --color-pit: #0a0a09;
+  --color-line: #34332e;
+  --color-edge: #45443d;
+  --color-dim: #5a5850;
+  --color-mute: #a8a69c;
+  --color-soft: #d2d0c6;
+  --color-bone: #f2f0e8;
+  --color-torch: #ffd21f;
+  --color-ink: #171500;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-pixel: "Pixelify Sans", "Inter", system-ui, sans-serif;
+}
+
+@utility pix {
+  image-rendering: pixelated;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+    background: var(--color-ground);
+    color: var(--color-bone);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.35;
+    cursor: default;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+  a {
+    color: var(--color-bone);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  a:hover {
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-bone);
+    outline-offset: 3px;
+  }
+  input[type="search"]::-webkit-search-cancel-button {
+    display: none;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-edge);
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-pit);
+  }
+}
+
+@layer components {
+  .tb {
+    --t: 4px;
+    --b: 2px;
+    --hi: #4a4942;
+    --lo: #26251f;
+    --base: #0a0a09;
+    --face: #34332e;
+    --ink: #f2f0e8;
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+    border: 0;
+    padding: 0 0 var(--t);
+    background: var(--base);
+    color: var(--ink);
+    font: 600 13px var(--font-sans);
+    cursor: pointer;
+  }
+  .tb .f {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-sizing: border-box;
+    height: 32px;
+    padding: 0 12px;
+    white-space: nowrap;
+    background: var(--face);
+    box-shadow:
+      inset var(--b) var(--b) 0 var(--hi),
+      inset calc(var(--b) * -1) calc(var(--b) * -1) 0 var(--lo);
+    transition:
+      transform 0.07s steps(2),
+      filter 0.1s;
+  }
+  .tb:hover .f {
+    filter: brightness(1.07);
+  }
+  .tb:active .f {
+    transform: translateY(var(--t));
+    filter: none;
+    box-shadow:
+      inset var(--b) var(--b) 0 var(--lo),
+      inset calc(var(--b) * -1) calc(var(--b) * -1) 0 var(--hi);
+  }
+  .tb.p {
+    --hi: #ffe873;
+    --lo: #d9ae00;
+    --base: #8f7400;
+    --face: #ffd21f;
+    --ink: #171500;
+  }
+  .tb.w {
+    --hi: #ffffff;
+    --lo: #c4c2b8;
+    --base: #7a786f;
+    --face: #f2f0e8;
+    --ink: #141412;
+  }
+  .tb.md {
+    --t: 5px;
+    font-size: 14px;
+  }
+  .tb.md .f {
+    height: 40px;
+    padding: 0 16px;
+  }
+  .tb.lg {
+    --t: 6px;
+    --b: 3px;
+    font: 700 28px var(--font-pixel);
+  }
+  .tb.lg .f {
+    height: 62px;
+    gap: 12px;
+  }
+  .well {
+    background: var(--color-pit);
+    box-shadow:
+      inset 2px 2px 0 #000,
+      inset -2px -2px 0 var(--color-line);
+  }
+  .mark {
+    display: inline-block;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    width: 9px;
+    height: 9px;
+  }
+  .mark.full {
+    background: var(--color-bone);
+  }
+  .mark.hollow {
+    border: 2px solid var(--color-bone);
+  }
+  .mark.grey {
+    background: var(--color-dim);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tb .f {
+    transition: none;
+  }
+}
