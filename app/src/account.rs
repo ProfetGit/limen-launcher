@@ -5,6 +5,8 @@ use tauri::{AppHandle, Emitter, State};
 
 use crate::{Inner, Shared, now_ms, views};
 
+const DEFAULT_CLIENT_ID: &str = "7453bee8-b52b-47db-8eaf-e69287113c11";
+
 #[derive(Default, Clone, Serialize, Deserialize)]
 pub struct Config {
     #[serde(default)]
@@ -29,7 +31,10 @@ impl Config {
     }
 
     pub fn client_id(&self) -> Option<&str> {
-        self.ms_client_id.as_deref().filter(|s| !s.is_empty())
+        self.ms_client_id
+            .as_deref()
+            .filter(|s| !s.is_empty())
+            .or(Some(DEFAULT_CLIENT_ID))
     }
 }
 
